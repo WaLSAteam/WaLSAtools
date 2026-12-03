@@ -10,8 +10,8 @@
 
 <p align="left">
     <a href="#"><img src="https://img.shields.io/badge/WaLSAtools-v1.0.1-0066cc"></a> 
-    <a href="https://walsa.team" target="_blank"><img src="https://img.shields.io/badge/powered%20by-WaLSA%20Team-000d1a"></a>
-    <a href="https://walsa.tools/license"><img src="https://img.shields.io/badge/license-Apache%202.0-green"></a>
+    <a href="https://WaLSA.team" target="_blank"><img src="https://img.shields.io/badge/powered%20by-WaLSA%20Team-000d1a"></a>
+    <a href="https://WaLSA.tools/license"><img src="https://img.shields.io/badge/license-Apache%202.0-green"></a>
     <a href="https://doi.org/10.5281/zenodo.14978610"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.14978610-blue.svg" alt="DOI"></a>
     <a href="https://github.com/WaLSAteam/WaLSAtools/blob/main/CONTRIBUTORS.md"><img src="https://img.shields.io/badge/contributors-30-gold" alt="Contributors"></a>
     <a href="https://pypi.org/project/WaLSAtools/"><img src="https://img.shields.io/pypi/v/WaLSAtools.svg?v=1" alt="PyPI Latest Release"></a>
@@ -132,7 +132,7 @@ If you use WaLSAtools in your research, please consider citing:
 ## **Contributing**
 
 We welcome contributions from researchers and developers across all disciplines.   
-To learn how to get involved, report issues, or propose improvements, please refer to our [Contribution Guide](https://walsa.tools/contribution/).
+To learn how to get involved, report issues, or propose improvements, please refer to our [Contribution Guide](https://WaLSA.tools/contribution/).
 
 You can also explore the list of [Contributors](https://github.com/WaLSAteam/WaLSAtools/blob/main/CONTRIBUTORS.md) to date.
 

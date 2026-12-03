@@ -202,7 +202,7 @@ All time series are pre-processed to mitigate unwanted effects, such as long-ter
         *   Assumes the wave field is statistically homogeneous and stationary.
         *   Can be sensitive to edge effects and noise.
 
-        For a detailed description of the Fourier filtering technique, refer to the [step-by-step guide](https://walsa.tools/pdf/QUEEFF_manual.pdf){target=_blank} of the original (QUEEFF) code integrated into **WaLSAtools**.
+        For a detailed description of the Fourier filtering technique, refer to the [step-by-step guide](https://WaLSA.tools/pdf/QUEEFF_manual.pdf){target=_blank} of the original (QUEEFF) code integrated into **WaLSAtools**.
 
     === "Mean Power"
         The mean power spectrum provides a global view of the oscillatory behaviour within a region of interest. It is calculated by averaging the power spectra of individual pixels across the spatial domain.
@@ -333,8 +333,8 @@ We welcome contributions from the community to help us expand and improve **WaLS
 
   [1]: https://www.nv5geospatialsoftware.com/Products/IDL
   [2]: https://WaLSA.team
-  [3]: https://walsa.tools/contribution/
-  [6]: https://walsa.tools/pdf/QUEEFF_manual.pdf
+  [3]: https://WaLSA.tools/contribution/
+  [6]: https://WaLSA.tools/pdf/QUEEFF_manual.pdf
   [7]: https://iopscience.iop.org/article/10.3847/1538-4357/aa73d6/pdf
   [8]: https://arxiv.org/pdf/2103.11639.pdf
   [9]: https://www.python.org/about/

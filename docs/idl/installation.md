@@ -87,5 +87,5 @@ Alternatively, you can download the WaLSAtools package as a [zip file][5]{target
   [2]: https://github.com/WaLSAteam/WaLSAtools
   [3]: https://www.nv5geospatialsoftware.com/Products/IDL
   [4]: setting-idl-path.md
-  [5]: https://github.com/WaLSAteam/WaLSAtools/zipball/master/
+  [5]: https://github.com/WaLSAteam/WaLSAtools/archive/refs/heads/main.zip
   [6]: https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls

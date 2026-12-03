@@ -65,14 +65,14 @@
   </section>
 <script>
   function prolanguage() {
-    var thprolans = __md_get("__palette") || { index: e.findIndex((r) => matchMedia(r.getAttribute("data-md-color-media")).matches) };
+    var thprolans = __md_get("__palette") || { index: 1 };
     if (thprolans.index == 0) {
-       window.location = "https://walsa.tools/idl/introduction/";
+       window.location = "{{ 'idl/introduction/' | url }}";
     } else if (thprolans.index == 1) {
-      window.location = "https://walsa.tools/python/introduction/";
+      window.location = "{{ 'python/introduction/' | url }}";
     }
   };
 </script>
 {% endblock %}
 {% block content %}{% endblock %}
-{% block footer %}{% endblock %}
+{% block footer %}{{ super() }}{% endblock %}
