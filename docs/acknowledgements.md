@@ -17,7 +17,7 @@ WaLSAtools development is inspired by and connected to the introductory review a
 > ["Wave analysis tools" – Jafarzadeh et al. (2025), *Nature Reviews Methods Primers*](https://www.nature.com/articles/s43586-025-00392-0)
 
 For a full list of contributors to WaLSAtools, see our [Contributors](https://github.com/WaLSAteam/WaLSAtools/blob/main/CONTRIBUTORS.md) page.   
-For citation details and co-authorship of the foundational review article, see our [Citation](https://walsa.tools/citation/) page.
+For citation details and co-authorship of the foundational review article, see our [Citation](https://WaLSA.tools/citation/) page.
 
 ---
 

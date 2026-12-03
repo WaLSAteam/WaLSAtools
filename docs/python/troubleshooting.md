@@ -9,12 +9,12 @@ This page provides detailed solutions to common issues encountered during the in
 
 If you experience a problem not listed here, we recommend:
 
-- First, carefully reviewing the [Beginner-Friendly Guide](https://walsa.tools/python/beginner-friendly-guide/) and this Troubleshooting page. 
+- First, carefully reviewing the [Beginner-Friendly Guide](https://WaLSA.tools/python/beginner-friendly-guide/) and this Troubleshooting page.
 - If the issue remains unresolved, posting your question in our [GitHub Discussions](https://github.com/WaLSAteam/WaLSAtools/discussions) area. 
-- If the problem appears to be a confirmed bug, submitting a [GitHub Issue](https://github.com/WaLSAteam/WaLSAtools/issues) (see the [Contribution](https://walsa.tools/contribution/) guideline for details). 
+- If the problem appears to be a confirmed bug, submitting a [GitHub Issue](https://github.com/WaLSAteam/WaLSAtools/issues) (see the [Contribution](https://WaLSA.tools/contribution/) guideline for details).
 
 !!! walsa-issues "New here?"
-    Many installation and setup problems are already covered step-by-step in the [Beginner-Friendly Guide](https://walsa.tools/python/beginner-friendly-guide/). We highly recommend checking it if you haven't already.
+    Many installation and setup problems are already covered step-by-step in the [Beginner-Friendly Guide](https://WaLSA.tools/python/beginner-friendly-guide/). We highly recommend checking it if you haven't already.
 
 -----
 
@@ -35,7 +35,7 @@ If you experience a problem not listed here, we recommend:
   Use `python --version` to check that you are running Python 3.11 or later. If `python setup.py install` reports missing `setuptools`, install from the `codes/python` directory using `python -m pip install .`.
 
 - **Virtual environment not used**:  
-  To avoid conflicts (especially with libraries like **NumPy 2.0+**), we strongly recommend creating a clean [virtual environment](https://walsa.tools/python/beginner-friendly-guide/#step-2-create-a-virtual-environment).
+  To avoid conflicts (especially with libraries like **NumPy 2.0+**), we strongly recommend creating a clean [virtual environment](https://WaLSA.tools/python/beginner-friendly-guide/#step-2-create-a-virtual-environment).
 
 	!!! walsa-warning "Conda Users"
 		If you are using [`Anaconda`](https://www.anaconda.com) or [`Miniconda`](https://www.anaconda.com/docs/getting-started/miniconda/main), be aware that some pre-installed packages (like numpy, scipy, matplotlib) may not match the latest stable versions or may be compiled differently, leading to compatibility problems.
@@ -60,21 +60,16 @@ If you experience a problem not listed here, we recommend:
 **Specific Issue:**  
 Some users reported installation failures due to **NumPy ABI (Application Binary Interface)** conflicts, especially when using **NumPy 2.0.0+**. See the [GitHub Discussion here](https://github.com/WaLSAteam/WaLSAtools/discussions/4#discussioncomment-12944031) for more details.
 
-**Solution:**  
-If you encounter NumPy-related errors:
+**Solution:**
+Install WaLSAtools in a fresh virtual environment and let pip resolve the dependencies declared for your Python version:
 
-- Ensure you are installing inside a **fresh virtual environment**.
-- Manually install a compatible NumPy version:
+```bash
+pip install --upgrade pip
+pip install WaLSAtools
+pip check
+```
 
-    ```bash
-    pip install "numpy<2.0"
-    ```
-
-- Then reinstall WaLSAtools:
-
-    ```bash
-    pip install WaLSAtools
-    ```
+Do not apply a blanket `numpy<2.0` downgrade: the current package requires NumPy 2.1.3 on Python 3.11–3.13 and newer NumPy versions on later Python releases. For an existing environment with an ABI error, recreate the environment rather than mixing incompatible NumPy and compiled-package versions.
 
 !!! walsa-important "Important"
     Avoid using pre-installed system Python or OS-level packages (e.g., `/usr/bin/python3`) for WaLSAtools. Always prefer user-managed virtual environments.
@@ -168,35 +163,20 @@ Different behavior (e.g., function outputs, warnings) can occur due to:
 **Solution:**  
 Check installed versions and compare them with those listed in [`requirements.txt`](https://github.com/WaLSAteam/WaLSAtools/blob/main/codes/python/requirements.txt) under `WaLSAtools/codes/python`:
 ```python
-import astropy
-import IPython
-import ipywidgets
-import matplotlib
-import numba
-import numpy
-import pyfftw
-import scipy
-import setuptools
-import skimage
-import tqdm
+from importlib.metadata import PackageNotFoundError, version
 
-modules = {
-    'astropy': astropy,
-    'ipython': IPython,
-    'ipywidgets': ipywidgets,
-    'matplotlib': matplotlib,
-    'numba': numba,
-    'numpy': numpy,
-    'pyFFTW': pyfftw,
-    'scipy': scipy,
-    'setuptools': setuptools,
-    'scikit-image': skimage,
-    'tqdm': tqdm
-}
-
-for name, module in modules.items():
-    print(f"{name}: {module.__version__}")
+packages = [
+    "WaLSAtools", "astropy", "ipython", "ipywidgets", "matplotlib",
+    "numba", "numpy", "pyFFTW", "scipy", "setuptools", "scikit-image", "tqdm",
+]
+for package in packages:
+    try:
+        print(f"{package}: {version(package)}")
+    except PackageNotFoundError:
+        print(f"{package}: not installed")
 ```
+
+This reports distribution versions without importing the scientific libraries. pyFFTW is not required on Python 3.15 and later; see the [installation guide](installation.md) for the SciPy FFT fallback.
 
 Always install WaLSAtools inside a fresh environment with the recommended package versions (that is done automatically when installing WaLSAtools).
 
@@ -204,9 +184,9 @@ Always install WaLSAtools inside a fresh environment with the recommended packag
 
 ## Additional Resources :material-book-open-outline:
 
-- [Beginner-Friendly Guide](https://walsa.tools/python/beginner-friendly-guide/)
-- [Installation Guide](https://walsa.tools/python/installation/)
-- [Contribution Guidelines](https://walsa.tools/contribution/)
+- [Beginner-Friendly Guide](https://WaLSA.tools/python/beginner-friendly-guide/)
+- [Installation Guide](https://WaLSA.tools/python/installation/)
+- [Contribution Guidelines](https://WaLSA.tools/contribution/)
 - [GitHub Discussions](https://github.com/WaLSAteam/WaLSAtools/discussions)
 
 !!! walsa-issues "Still stuck?"

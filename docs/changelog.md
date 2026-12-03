@@ -6,6 +6,10 @@ template: main.html
 
 ## WaLSAtools
 
+### 1.0.1
+
+Maintenance release correcting spectral and wave-analysis calculations, repairing the command-line entry point, and updating Python dependency handling. Affected results can differ where a calculation was corrected. See the [full release notes](releases/v1.0.1.md).
+
 ### 1.0.0  <small>_ January 05, 2025 _</small>
 
 **Initial Release**

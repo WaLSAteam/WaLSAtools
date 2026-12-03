@@ -4,7 +4,7 @@ template: main.html
 
 # Troubleshooting
 
-This page provides solutions to common issues encountered during the installation or usage of WaLSAtools in IDL. If you encounter a problem not listed here, please refer to the [WaLSAtools documentation](https://walsa.tools) or [contact us](mailto:walsatools@gmail.com) for assistance.
+This page provides solutions to common issues encountered during the installation or usage of WaLSAtools in IDL. If you encounter a problem not listed here, please refer to the [WaLSAtools documentation](https://WaLSA.tools) or [contact us](mailto:walsatools@gmail.com) for assistance.
 
 ## WaLSAtools Not Recognized
 

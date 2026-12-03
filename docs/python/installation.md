@@ -8,7 +8,7 @@ title: Installation
 ## Install WaLSAtools :material-package-variant-closed:
 
 This page provides a direct and simple installation guide for **WaLSAtools**.    
-For a complete beginner-friendly setup from scratch, see the [Beginner's Guide](https://walsa.tools/python/beginner-friendly-guide/).
+For a complete beginner-friendly setup from scratch, see the [Beginner's Guide](https://WaLSA.tools/python/beginner-friendly-guide/).
 
 ---
 
@@ -33,7 +33,7 @@ Before installing WaLSAtools, ensure you have the following:
     To avoid conflicts with existing packages (especially due to major changes in packages like NumPy 2.0+),
     we strongly recommend installing WaLSAtools inside a fresh virtual environment.
     This keeps WaLSAtools and its dependencies isolated from your system-wide Python or other projects.
-    If you are new to virtual environments, you can refer to our [Beginner's Guide](https://walsa.tools/python/beginner-friendly-guide/) for a full setup tutorial.
+    If you are new to virtual environments, you can refer to our [Beginner's Guide](https://WaLSA.tools/python/beginner-friendly-guide/) for a full setup tutorial.
 
 ## Installation via pip (Recommended) :material-cloud-download-outline:
 
@@ -74,7 +74,7 @@ If you prefer installing the development version directly from GitHub:
 This method ensures you have access to the latest updates and examples.
 
 !!! walsa-info "Cloning the GitHub repository"
-    Even if you install WaLSAtools via PyPI, we strongly recommend also cloning the WaLSAtools GitHub repository. This gives you full access to the source code, worked examples, and documentation files, and ensures you can easily explore, customize, or [contribute](https://walsa.tools/contribution/) to the project.
+    Even if you install WaLSAtools via PyPI, we strongly recommend also cloning the WaLSAtools GitHub repository. This gives you full access to the source code, worked examples, and documentation files, and ensures you can easily explore, customize, or [contribute](https://WaLSA.tools/contribution/) to the project.
 
 ## Verifying the Installation :material-check-decagram:
 
@@ -88,7 +88,7 @@ If installed correctly, WaLSAtools’ interactive welcome menu will appear 🎉
 
 ## Need Help? :material-lifebuoy:
 
-If you encounter any issues during installation, first check our [Troubleshooting](https://walsa.tools/python/troubleshooting/) and/or [Beginner's Guide](https://walsa.tools/python/beginner-friendly-guide/) pages.
+If you encounter any issues during installation, first check our [Troubleshooting](https://WaLSA.tools/python/troubleshooting/) and/or [Beginner's Guide](https://WaLSA.tools/python/beginner-friendly-guide/) pages.
 If you still need help, browse the topics in our [GitHub discussion](https://github.com/WaLSAteam/WaLSAtools/discussions) — and feel free to post your question if your issue has not yet been addressed.
  
  <br>

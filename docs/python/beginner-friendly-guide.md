@@ -115,7 +115,7 @@ pyenv activate walsa_env_3_12_8
 !!! walsa-info "If `pyenv` is not initialized properly"
     Double-check your .bashrc (or .bash_profile) / .zshrc entries and reload (`source`) them.
 
-## Step 3: Install WaLSAtools <img src="https://walsa.team/images/WaLSAtools-black.svg" style="height: 1.2em; vertical-align: middle; margin-left: 0.2em; padding-bottom: 0.2em">
+## Step 3: Install WaLSAtools <img src="https://WaLSA.team/images/WaLSAtools-black.svg" style="height: 1.2em; vertical-align: middle; margin-left: 0.2em; padding-bottom: 0.2em">
 
 First, upgrade `pip`:
 ```bash
@@ -159,7 +159,7 @@ Although WaLSAtools has already been installed via pip, we strongly recommend al
 - Worked examples demonstrating practical analyses,
 - The full set of documentation files used to build this website.
 
-Having the local repository allows you to explore the materials at your own pace, customize them if needed, and even contribute improvements by submitting a pull request (see the [Contribution](https://walsa.tools/contribution/) page for details).
+Having the local repository allows you to explore the materials at your own pace, customize them if needed, and even contribute improvements by submitting a pull request (see the [Contribution](https://WaLSA.tools/contribution/) page for details).
 
 To clone the repository, simply run:
 ```
@@ -215,9 +215,9 @@ VS Code supports interactive notebooks (.ipynb), standard Python scripts (.py), 
 
 You have now installed Python, set up a clean environment, and verified WaLSAtools.
 
-Explore the [Analysis Tools](https://walsa.tools/python/WaLSAtools/) page and the worked examples.
+Explore the [Analysis Tools](https://WaLSA.tools/python/WaLSAtools/) page and the worked examples.
 
 !!! walsa-issues "Still stuck?"
-    Check the [Troubleshooting](https://walsa.tools/python/troubleshooting/) page or post your question in our [GitHub discussion](https://github.com/WaLSAteam/WaLSAtools/discussions).
+    Check the [Troubleshooting](https://WaLSA.tools/python/troubleshooting/) page or post your question in our [GitHub discussion](https://github.com/WaLSAteam/WaLSAtools/discussions).
 
 <br>
