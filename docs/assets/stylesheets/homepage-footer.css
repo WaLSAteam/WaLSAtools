@@ -1,0 +1,16 @@
+/* White homepage footer; interior pages retain the shared dark footer. */
+.walsa-home-footer {
+  --md-footer-bg-color:#fff;
+  --md-footer-bg-color--dark:#fff;
+  --md-footer-fg-color:#161b22;
+  --md-footer-fg-color--light:#53606d;
+  --md-footer-fg-color--lighter:#53606d;
+  background:#fff;
+}
+.walsa-home-footer .md-footer,
+.walsa-home-footer .md-footer-meta { background:#fff; }
+.walsa-home-footer .md-footer-copyright__highlight { color:#53606d; }
+.walsa-home-footer .md-social__link:focus-visible {
+  outline:2px solid currentColor;
+  outline-offset:3px;
+}
