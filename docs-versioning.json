@@ -1,0 +1,8 @@
+{
+  "project": "WaLSAtools",
+  "site_url": "https://WaLSA.tools/",
+  "version_file": "codes/python/setup.py",
+  "first_version": "1.0.0",
+  "documentation_revisions": {},
+  "strict": true
+}

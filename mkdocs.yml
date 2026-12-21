@@ -2,7 +2,7 @@
 site_name: WaLSAtools
 site_description: WaLSAtools – Wave Analysis Tools - is an open-source library for analysing a wide variety of wave phenomena in time series data, including images and multi-dimensional datasets.
 site_author: WaLSA Team (https://WaLSA.team)
-site_url: https://WaLSA.tools
+site_url: https://WaLSA.tools/
 
 # Repository
 repo_name: WaLSAtools

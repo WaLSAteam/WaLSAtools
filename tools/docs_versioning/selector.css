@@ -1,0 +1,136 @@
+/* Developed by: WaLSA Team - Shahin Jafarzadeh et al.
+ * Part of WaLSAtools: https://github.com/WaLSAteam/WaLSAtools
+ * Licence: Apache License, Version 2.0.
+ */
+/* Keep the project name and version visible when the page title appears. */
+.md-header__title {
+    min-width: 0;
+}
+
+.md-header__title > .md-header__ellipsis {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+}
+
+.md-header__title .md-header__topic:first-child,
+.md-header__title[data-md-state="active"] .md-header__topic:first-child {
+    position: static;
+    flex: 0 0 auto;
+    align-items: center;
+    max-width: 100%;
+    opacity: 1;
+    pointer-events: auto;
+    transform: none;
+    z-index: 0;
+}
+
+.md-header__title .md-header__topic + .md-header__topic {
+    position: static;
+    min-width: 0;
+    flex: 1 1 auto;
+}
+
+.walsa-docs-version {
+    display: inline-flex;
+    position: relative;
+    align-items: center;
+    flex: 0 0 auto;
+    margin-inline-start: .4rem;
+    color: inherit;
+    line-height: 1.2;
+}
+
+.walsa-docs-version::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: .38rem;
+    width: .32rem;
+    height: .32rem;
+    border-bottom: 1.5px solid currentColor;
+    border-right: 1.5px solid currentColor;
+    transform: translateY(-20%) rotate(45deg);
+    pointer-events: none;
+}
+
+.walsa-docs-version select {
+    appearance: none;
+    -webkit-appearance: none;
+    color: inherit;
+    background: transparent;
+    border: 1px solid currentColor;
+    border-color: color-mix(in srgb, currentColor 32%, transparent);
+    border-radius: .45rem;
+    padding: .18rem .85rem .18rem .4rem;
+    font: inherit;
+    font-size: .62rem;
+    font-weight: 500;
+    line-height: 1.3;
+    cursor: pointer;
+    field-sizing: content;
+    /* Keep this header control independent of the analysis-page menus. */
+    width: auto !important;
+    height: auto !important;
+    min-width: 0;
+    margin: 0;
+}
+
+.walsa-docs-version select:focus {
+    border-color: color-mix(in srgb, currentColor 32%, transparent);
+    box-shadow: none;
+}
+
+.walsa-docs-version select:hover {
+    background: color-mix(in srgb, currentColor 7%, transparent);
+}
+
+.walsa-docs-version select option {
+    color: #242424;
+    background: #fff;
+}
+
+.walsa-docs-version select:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+/* The theme's announcement region spans the full width of the header. */
+.md-banner__inner:has(> .walsa-docs-version-notice) {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+.walsa-docs-version-notice {
+    padding: .3rem .8rem;
+    background: #f5f5f5;
+    color: #363636;
+    border-bottom: 1px solid #dedede;
+    text-align: center;
+    font-size: .7rem;
+}
+
+.walsa-docs-version-notice a {
+    color: #a53d16;
+    text-decoration: underline;
+}
+
+@media (max-width: 46em) {
+    .md-header__title .md-header__topic + .md-header__topic {
+        display: none;
+    }
+
+    .walsa-docs-version {
+        margin-inline-start: .25rem;
+    }
+
+    .walsa-docs-version select {
+        font-size: .58rem;
+        padding-inline-start: .3rem;
+        padding-inline-end: .7rem;
+    }
+
+    .walsa-docs-version::after {
+        inset-inline-end: .28rem;
+    }
+}

@@ -48,11 +48,25 @@ File                      | Description
 
 ## Editing Documents :material-file-document-edit:
 
-All documentation is written in Markdown, with some additional syntax and extensions. It is converted to HTML using Python Markdown and deployed via [`gh-pages`][1]{target=_blank}. For those new to Markdown, you can learn about its syntax and structure [here][2]{target=_blank}. 
+All documentation is written in Markdown, with some additional syntax and extensions. It is converted to HTML using Python Markdown and deployed through [GitHub Pages][1]{target=_blank}. For those new to Markdown, you can learn about its syntax and structure [here][2]{target=_blank}.
 
 ### Recommended Tools:
 - **Markdown Editing**: Using [Visual Studio Code][3]{target=_blank}  is highly recommended for working with Markdown files and coding in Python, IDL, or other languages. To ensure an optimal experience, install all necessary extensions for Markdown and the relevant programming languages.
 - **Contribution Process**: Edit Markdown files directly within the `docs` directory and submit your changes via pull requests. Always preview changes locally before pushing updates.
+
+### Preview versioned documentation
+
+From the repository root, using Python 3.12 or newer:
+
+```bash
+python3.12 -m venv .venv-docs
+source .venv-docs/bin/activate
+pip install -r requirements-docs.txt
+python tools/build_versioned_docs.py
+python -m http.server 8000 --bind 127.0.0.1 --directory site-versions
+```
+
+Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/). The website opens the current version by default. Choose an earlier release using the version menu beside the project name. The logo and Home return to the current version. The GitHub Pages workflow publishes the versioned site from `main` and release tags. Generated files in `site-versions/` are excluded from the repository.
 
   [1]: https://www.mkdocs.org/user-guide/deploying-your-docs/
   [2]: https://www.markdownguide.org
