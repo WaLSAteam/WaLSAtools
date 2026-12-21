@@ -42,3 +42,7 @@ Thumbs.db
 # Exclude .jpg files in specific folders
 examples/python/Worked_examples__NRMP/Video_Snapshots/POD_spectral_images__video_S2/*.jpg
 examples/python/Worked_examples__NRMP/Video_Snapshots/SPOD_images__video_S4/*.jpg
+
+# Documentation preview
+/.venv-docs/
+/site-versions/
